@@ -1,0 +1,48 @@
+
+=== Lista 2026-2027 (skapad 2026-10-03, 60 dagar sedan) - topp 20 ===
+    1. MU     förväntad   +37 %   faktisk  -31.9 %
+    2. NVDA   förväntad   +38 %   faktisk  -33.0 %
+    3. AVGO   förväntad   +41 %   faktisk   -3.7 %
+    4. RDDT   förväntad   +34 %   faktisk  -33.2 %
+    5. SNDK   förväntad   +30 %   faktisk  -94.5 %
+    6. APP    förväntad   +53 %   faktisk  +59.5 %
+    7. ALB    förväntad   +36 %   faktisk  -20.5 %
+    8. GOOG   förväntad   +25 %   faktisk  -12.9 %
+    9. APO    förväntad   +27 %   faktisk   +8.3 %
+   10. JBL    förväntad   +38 %   faktisk  -15.1 %
+   11. FIX    förväntad   +27 %   faktisk  -29.3 %
+   12. COF    förväntad   +26 %   faktisk   -6.3 %
+   13. STX    förväntad   +37 %   faktisk  -30.1 %
+   14. FSLR   förväntad   +44 %   faktisk  -10.9 %
+   15. INCY   förväntad   +24 %   faktisk   +2.0 %
+   16. AMAT   förväntad   +29 %   faktisk  -36.0 %
+   17. NXPI   förväntad   +24 %   faktisk  +10.9 %
+   18. SCHW   förväntad   +25 %   faktisk   -3.3 %
+   19. FICO   förväntad   +50 %   faktisk   +5.2 %
+   20. MPWR   förväntad   +27 %   faktisk   -1.0 %
+  Snitt listan: -13.8 %   S&P 500 (SPY): -4.6 %   Slog index: 40 % av aktierna
+  Obs: perioden är inte slut än.
+
+=== Lista 2026-2027 (skapad 2026-11-01, 31 dagar sedan) - topp 20 ===
+    1. SNDK   förväntad   +62 %   faktisk  -91.8 %
+    2. MU     förväntad   +57 %   faktisk  -17.3 %
+    3. RDDT   förväntad   +61 %   faktisk   +7.7 %
+    4. NVDA   förväntad   +47 %   faktisk  -23.4 %
+    5. WDC    förväntad   +56 %   faktisk   -7.9 %
+    6. APP    förväntad   +58 %   faktisk  +87.2 %
+    7. MPWR   förväntad   +41 %   faktisk  +17.7 %
+    8. TER    förväntad   +41 %   faktisk   -9.4 %
+    9. LRCX   förväntad   +40 %   faktisk  -13.4 %
+   10. FIX    förväntad   +42 %   faktisk   -0.9 %
+   11. AMAT   förväntad   +49 %   faktisk  -11.4 %
+   12. KEYS   förväntad   +31 %   faktisk   -2.2 %
+   13. AVGO   förväntad   +47 %   faktisk   +4.8 %
+   14. ALB    förväntad   +36 %   faktisk   -8.6 %
+   15. DASH   förväntad   +34 %   faktisk   -5.5 %
+   16. STX    förväntad   +52 %   faktisk   -7.9 %
+   17. APH    förväntad   +29 %   faktisk   +5.7 %
+   18. HPE    förväntad   +32 %   faktisk  -15.3 %
+   19. META   förväntad   +26 %   faktisk   +5.4 %
+   20. APO    förväntad   +25 %   faktisk   +6.6 %
+  Snitt listan: -4.0 %   S&P 500 (SPY): -1.7 %   Slog index: 40 % av aktierna
+  Obs: perioden är inte slut än.
